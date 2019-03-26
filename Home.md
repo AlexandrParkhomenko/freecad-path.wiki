@@ -1,1 +1,4 @@
-Welcome to the FreeCAD wiki!
+Some interesting:
+- https://github.com/AliceVision photogrammetry with CUDA algorithms 
+- https://github.com/hughperkins/coriander converter CUDA to OpenCL
+- http://opencascade.wikidot.com/ru:content
